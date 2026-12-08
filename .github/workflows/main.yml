@@ -5,6 +5,10 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+defaults:
+  run:
+    working-directory: ZhViLiveTranslator
+
 jobs:
   build-ipa:
     runs-on: macos-latest
@@ -40,4 +44,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ZhViLiveTranslator-IPA
-          path: build/ZhViLiveTranslator.ipa
+          path: ZhViLiveTranslator/build/ZhViLiveTranslator.ipa
